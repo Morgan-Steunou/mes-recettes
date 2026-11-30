@@ -4,7 +4,7 @@ name: mes-recettes
 
 services:
   db:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     # POSTGRES_DB, POSTGRES_USER, POSTGRES_PASSWORD sont lus dans le .env du projet
     env_file:
       - path: ../.env
