@@ -163,7 +163,7 @@ EXPOSE 80 443 443/udp
 #   restore <nom>   : restaure une sauvegarde (« latest » : la plus récente), après en avoir
 #                     fait une de l'état actuel
 # Fichiers : /backups/<base>-AAAAMMJJ-HHMMSSZ.dump (format custom de pg_dump, compressé).
-FROM postgres:18-alpine AS backup
+FROM postgres:19-alpine AS backup
 COPY --chmod=755 <<'EOF' /usr/local/bin/backup
 #!/bin/sh
 set -eu
