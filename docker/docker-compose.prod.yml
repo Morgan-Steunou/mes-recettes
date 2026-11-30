@@ -28,7 +28,7 @@ x-prod-env: &prod-env
 
 services:
   db:
-    image: postgres:18-alpine
+    image: postgres:19-alpine
     env_file:
       - path: ../.env
         required: true
